@@ -40,3 +40,7 @@ content/materials/models/courier/*
 *.vjs_c
 
 node_modules
+*.vxml_c
+*.vtex_c
+*.vcss_c
+*.vpcf_c
